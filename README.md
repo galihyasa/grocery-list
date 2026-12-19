@@ -1,14 +1,5 @@
 # Grocery List
-
-## Identitas Mahasiswa
-
-| Keterangan | Detail |
-|---|---|
-| Judul Tugas | Grocery List (Aplikasi Daftar Belanja) |
-| Nama | I Kadek Galih Yasa Putrawan |
-| NIM | 2401010003 |
-| Jurusan | Sistem Informasi |
-| Mata Kuliah | Pemrograman Mobile |
+Aplikasi daftar belanja 
 
 ## Deskripsi Aplikasi
 
