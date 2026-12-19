@@ -1,9 +1,16 @@
 # Grocery List
-**Judul tugas** — Grocery List (aplikasi daftar belanja)
-**Nama** — I Kadek Galih Yasa Putrawan  
-**NIM** — 2401010003  
-**Jurusan** — Sistem Informasi
-**Mata kuliah** — pemograman Mobile
+
+## Identitas Mahasiswa
+
+| Keterangan | Detail |
+|---|---|
+| Judul Tugas | Grocery List (Aplikasi Daftar Belanja) |
+| Nama | I Kadek Galih Yasa Putrawan |
+| NIM | 2401010003 |
+| Jurusan | Sistem Informasi |
+| Mata Kuliah | Pemrograman Mobile |
+
+## Deskripsi Aplikasi
 
 Grocery List merupakan aplikasi daftar belanja berbasis Android yang dikembangkan menggunakan framework Flutter dan bahasa pemrograman Dart. Aplikasi ini dirancang untuk membantu pengguna dalam mencatat, mengelola, dan merencanakan kebutuhan belanja sehari-hari secara lebih praktis dan terorganisir.
 
